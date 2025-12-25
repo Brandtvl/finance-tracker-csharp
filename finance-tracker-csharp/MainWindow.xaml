@@ -1,0 +1,14 @@
+<Window x:Class="FinanceTracker.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        Title="Finance Tracker" Height="400" Width="500">
+    <StackPanel Margin="10">
+        <TextBox x:Name="AmountBox" />
+        <TextBox x:Name="CategoryBox" />
+        <ComboBox x:Name="TypeBox">
+            <ComboBoxItem Content="income"/>
+            <ComboBoxItem Content="expense"/>
+        </ComboBox>
+        <Button Content="Добавить" Click="Add_Click"/>
+        <TextBlock x:Name="BalanceText" FontSize="16"/>
+    </StackPanel>
+</Window>
